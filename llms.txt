@@ -1,0 +1,19 @@
+# python-edtech-deadline-mail
+
+> Python example for verified-domain learner deadline email reminders.
+
+## What this repository proves
+
+User outcome: A typed learner deadline workflow that verifies a domain before sending and returns a message id.
+Use case: edtech-deadline-reminders
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `POST /v1/email/send`
+
+Infrai capabilities used: email.domain.verify, email.domain.get, email.send
+Runnable entry points: `scripts/demo.py`
+Verification sources: `tests/conftest.py`, `tests/test_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
